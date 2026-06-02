@@ -1,0 +1,24 @@
+# 编译输出
+target/
+*.class
+
+# 日志
+*.log
+logs/
+
+# 敏感配置（重要！）
+application-*.yml
+application-*.yaml
+bootstrap-*.yml
+bootstrap-*.yaml
+*.local.yml
+*.local.yaml
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp
+*~
