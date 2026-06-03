@@ -49,7 +49,7 @@ public class SchedulerConfig {
      *
      * 注意：本地开发已注释此方法，因为频繁重启服务调用外部api
      */
-/*    @Bean
+    @Bean
     public ApplicationRunner startupCalendarSync() {
         return args -> {
             log.info("应用启动，检查日历数据同步配置...");
@@ -62,7 +62,7 @@ public class SchedulerConfig {
                 log.error("年节假日数据初始化失败");
             }
         };
-    }*/
+    }
 
     /**
      * 每年1月1日凌晨1点同步全年数据

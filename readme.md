@@ -111,22 +111,20 @@ API 文档
 | 日历管理 | /api/calendar/hr/**    | HR     |
 
 ## 未来优化
-轮询改为 Redis ZSET 延迟队列（秒级最终一致性）
-
-集成 RabbitMQ 解耦状态变更通知
-
-增加接口限流（令牌桶 / 漏桶）
-
-补充 JUnit + Mockito 单元测试
-
-提供 docker-compose.yml（MySQL + Redis 一键启动）
+- [ ] 定时任务改为 Redis ZSET 延迟队列，实现秒级状态同步
+- [ ] 引入 RabbitMQ 解耦通知模块，支持多渠道推送（邮件、钉钉）
+- [ ] 添加 Guava RateLimiter 接口限流
+- [ ] 补充 JUnit + Mockito 单元测试
+- [ ] 提供 docker-compose.yml 一键启动
 
 ## 关于作者
-何泽涛 | 江西财经大学 · 软件工程 | 2026 届
+- 何泽涛 | 江西财经大学 · 软件工程 | 2026 届
 
-GitHub：https://github.com/你的用户名
+- GitHub：https://github.com/3201075141-ui
 
-邮箱：3201075141@qq.com
+- 邮箱：3201075141@qq.com
+
+- 职位意向：Java 开发工程师（实习/校招）
 
 本系统为毕业设计，已独立完成设计、开发、测试、部署全流程。
 
@@ -142,7 +140,7 @@ GitHub：https://github.com/你的用户名
 ### 2. 克隆项目
 
 ```bash
-git clone https://github.com/你的用户名/smart-attendance.git
+git clone https://github.com/3201075141-ui/smart-attendance.git
 cd smart-attendance
 ```
 ### 3. 配置文件
